@@ -153,6 +153,11 @@ SsmsAutoBackup is currently an experimental developer tool. Use it on test datab
 
 It is not a replacement for database backups, transaction management, auditing or disaster recovery mechanisms.
 
+## Demo Video
+
+https://github.com/user-attachments/assets/25229058-9884-4d13-8a04-253781ab22f9
+
+
 ## License
 
 This project is licensed under the MIT License.
