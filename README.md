@@ -129,12 +129,12 @@ Regular F5 execution and application-generated SQL remain unaffected.
 
 This project is actively evolving, and I plan to improve it based on developer feedback.
 
+- [x] Manual cleanup of old backup tables.
 - [ ] Prevent DML execution when backup creation fails.
 - [ ] Custom keyboard shortcuts.
 - [ ] Confirmation dialog before execution.
 - [ ] Backup history management.
 - [ ] Easy data restoration.
-- [ ] Automatic cleanup of old backup tables.
 - [ ] Configurable backup settings.
 - [ ] Improved SQL statement support.
 - [ ] Stored procedure execution support.
@@ -155,8 +155,7 @@ It is not a replacement for database backups, transaction management, auditing o
 
 ## Demo Video
 
-https://github.com/user-attachments/assets/25229058-9884-4d13-8a04-253781ab22f9
-
+https://github.com/user-attachments/assets/6bb69189-f983-4ae7-a705-23fc0b5d8d75
 
 ## License
 
