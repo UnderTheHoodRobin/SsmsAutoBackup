@@ -59,6 +59,19 @@
           <ButtonText>Invoke SafeExecuteCommand</ButtonText>
         </Strings>
       </Button>
+    <Button guid="guidSsmsAutoBackupPackageCmdSet"
+        id="CleanupBackupsCommandId"
+        priority="0x0101"
+        type="Button">
+
+  <Parent guid="guidSsmsAutoBackupPackageCmdSet"
+          id="MyMenuGroup" />
+
+  <Strings>
+    <ButtonText>Cleanup Old Backups</ButtonText>
+  </Strings>
+
+</Button>
     </Buttons>
 
     <!--The bitmaps section is used to define the bitmaps that are used for the commands.-->
@@ -80,6 +93,7 @@
     <GuidSymbol name="guidSsmsAutoBackupPackageCmdSet" value="{54f99688-5372-4756-9d7f-633a005fb91f}">
       <IDSymbol name="MyMenuGroup" value="0x1020" />
       <IDSymbol name="SafeExecuteCommandId" value="0x0100" />
+    <IDSymbol name="CleanupBackupsCommandId" value="0x0101" />
     </GuidSymbol>
 
     <GuidSymbol name="guidImages" value="{9538c250-8cd5-4cab-89d4-cc3ccff44f16}" >

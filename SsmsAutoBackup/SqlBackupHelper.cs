@@ -219,6 +219,24 @@ namespace SsmsAutoBackup
 				sb.AppendLine(";");
 				sb.AppendLine();
 
+				// Mark the backup table as created by our extension.
+				sb.AppendLine("-- [Auto-Backup Metadata]");
+
+				sb.AppendLine("IF @@ERROR = 0");
+				sb.AppendLine("BEGIN");
+
+				sb.AppendLine("    EXEC sys.sp_addextendedproperty");
+				sb.AppendLine("        @name = N'SsmsAutoBackup.CreatedBy',");
+				sb.AppendLine("        @value = N'SsmsAutoBackup',");
+				sb.AppendLine("        @level0type = N'SCHEMA',");
+				sb.AppendLine("        @level0name = N'dbo',");
+				sb.AppendLine("        @level1type = N'TABLE',");
+				sb.AppendLine(
+					$"        @level1name = N'{backupName.Replace("'", "''")}';");
+
+				sb.AppendLine("END;");
+				sb.AppendLine();
+
 				sb.AppendLine("-- [Original SQL]");
 
 				// Append original statement without modifying it.
